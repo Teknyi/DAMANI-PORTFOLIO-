@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAMANI AZIZ - Portfolio CV</title>
+  <meta name="description" content="Portfolio CV de DAMANI AZIZ - Gestionnaire Achats & Logistique | Expertise en Optimisation des Coûts et Supply Chain">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: { 600: '#0A2F6C', 700: '#4A7B9D' },
+            steel: '#4A7B9D',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; }
+    .dark body { background-color: #0f172a; }
+    .dark { color-scheme: dark; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 transition-colors duration-300">
+  <div id="app" class="min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white rounded-full -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-white rounded-full translate-y-1/2 -translate-x-1/2"></div>
+      </div>
+
+      <div class="container mx-auto px-4 py-8 relative z-10">
+        <!-- Top Bar -->
+        <div class="flex justify-between items-center mb-8">
+          <div class="flex items-center gap-3">
+            <button id="themeToggle" class="px-3 py-2 bg-white/20 hover:bg-white/30 rounded-lg transition-all duration-300" title="Changer le thème">
+              <svg id="sunIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+              </svg>
+              <svg id="moonIcon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707-12.728-.707-.707 12.728 12.728.707z"></path>
+              </svg>
+            </button>
+            <a href="/aziz-damani-cv.html" download="DAMANI_AZIZ_CV.html" class="flex items-center gap-2 px-4 py-2 bg-white/20 hover:bg-white/30 rounded-lg transition-all duration-300 text-sm font-medium">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+              </svg>
+              <span>CV HTML</span>
+            </a>
+          </div>
+
+          <!-- Language Selector -->
+          <div class="flex items-center gap-2 rounded-lg p-1 bg-white/10 backdrop-blur-sm">
+            <button onclick="setLang('fr')" class="lang-btn px-4 py-2 rounded-md font-medium bg-white text-[#0A2F6C]">FR</button>
+            <button onclick="setLang('ar')" class="lang-btn px-4 py-2 rounded-md font-medium text-white/80 hover:text-white hover:bg-white/20">ع</button>
+            <button onclick="setLang('en')" class="lang-btn px-4 py-2 rounded-md font-medium text-white/80 hover:text-white hover:bg-white/20">EN</button>
+          </div>
+        </div>
+
+        <!-- Main Header Content -->
+        <div class="flex flex-col md:flex-row items-center gap-8">
+          <!-- Profile Photo -->
+          <div class="relative flex-shrink-0">
+            <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white/30 shadow-2xl bg-[#0A2F6C] flex items-center justify-center">
+              <span class="text-white text-4xl font-bold">AD</span>
+            </div>
+            <div class="absolute -bottom-2 -right-2 w-10 h-10 bg-[#4A7B9D] rounded-full flex items-center justify-center border-2 border-white">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Name and Title -->
+          <div class="text-center md:text-left flex-1">
+            <p class="text-sm md:text-base text-white/80 mb-2 tracking-widest uppercase">Portfolio CV</p>
+            <h1 class="text-3xl md:text-5xl font-bold mb-3 tracking-tight">DAMANI AZIZ</h1>
+            <p class="text-lg md:text-xl text-white/90 mb-6 max-w-xl">Gestionnaire Achats & Logistique | Expertise en Optimisation des Coûts et Supply Chain</p>
+
+            <!-- Contact Info -->
+            <div class="flex flex-wrap justify-center md:justify-start gap-4 md:gap-6">
+              <a href="mailto:dmn.aziz@gmail.com" class="flex items-center gap-2 text-sm hover:text-white/80 transition-colors">
+                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <span class="hidden sm:inline">dmn.aziz@gmail.com</span>
+              </a>
+              <a href="tel:+212633676824" class="flex items-center gap-2 text-sm hover:text-white/80 transition-colors">
+                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                  </svg>
+                </div>
+                <span class="hidden sm:inline">+212 633 676 824</span>
+              </a>
+              <div class="flex items-center gap-2 text-sm">
+                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  </svg>
+                </div>
+                <span class="hidden sm:inline">Guelmim, Maroc</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 max-w-6xl">
+      <!-- Professional Summary -->
+      <div class="mb-12">
+        <!-- Objective Hero Card -->
+        <div class="bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] rounded-2xl p-8 md:p-10 text-white mb-8 shadow-xl">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+            </div>
+            <span class="text-sm font-medium bg-white/10 px-4 py-2 rounded-full">Cible : KNOUZ Mining</span>
+          </div>
+          <h2 class="text-2xl md:text-3xl font-bold mb-4" data-i18n="objective">Objectif Professionnel</h2>
+          <p class="text-lg leading-relaxed opacity-90" id="objectiveText">Rejoindre KNOUZ Mining pour mettre mon expertise en achats et logistique au service de l'optimisation des opérations minières en Afrique de l'Ouest.</p>
+        </div>
+
+        <!-- Summary Card -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 border border-gray-200 shadow-lg dark:bg-slate-800 dark:border-slate-700">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-lg bg-[#0A2F6C]/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-[#0A2F6C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold dark:text-white" data-i18n="summary">Résumé Professionnel</h3>
+          </div>
+          <p class="text-[#2C3E50] leading-relaxed text-base md:text-lg dark:text-slate-300" id="summaryText">Fort d'une expérience terrain en logistique et gestion d'équipes, je souhaite mettre ma rigueur et ma capacité à optimiser les coûts au service des opérations de KNOUZ Mining en Mauritanie. Mon expertise en supply chain et ma connaissance du secteur minier me permettront de contribuer efficacement à la chaîne d'approvisionnement de l'entreprise.</p>
+
+          <!-- Key Strengths -->
+          <div class="mt-6 pt-6 border-t border-[#E9ECEF] dark:border-slate-700">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div class="bg-[#F8F9FA] dark:bg-slate-700 rounded-xl p-4 text-center">
+                <span class="text-2xl mb-2 block">💰</span>
+                <span class="text-sm font-medium text-[#2C3E50] dark:text-slate-300">Optimisation des coûts</span>
+              </div>
+              <div class="bg-[#F8F9FA] dark:bg-slate-700 rounded-xl p-4 text-center">
+                <span class="text-2xl mb-2 block">🔗</span>
+                <span class="text-sm font-medium text-[#2C3E50] dark:text-slate-300">Supply Chain</span>
+              </div>
+              <div class="bg-[#F8F9FA] dark:bg-slate-700 rounded-xl p-4 text-center">
+                <span class="text-2xl mb-2 block">📦</span>
+                <span class="text-sm font-medium text-[#2C3E50] dark:text-slate-300">Logistique</span>
+              </div>
+              <div class="bg-[#F8F9FA] dark:bg-slate-700 rounded-xl p-4 text-center">
+                <span class="text-2xl mb-2 block">👥</span>
+                <span class="text-sm font-medium text-[#2C3E50] dark:text-slate-300">Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience Section -->
+      <section class="bg-white rounded-2xl p-6 md:p-8 border border-gray-200 shadow-lg dark:bg-slate-800 dark:border-slate-700 mb-8">
+        <h2 class="text-2xl font-bold mb-6 flex items-center gap-3 text-[#0A2F6C] dark:text-white">
+          <span class="w-10 h-10 rounded-lg bg-[#0A2F6C]/10 dark:bg-slate-700 flex items-center justify-center">
+            <svg class="w-5 h-5 text-[#0A2F6C] dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+          </span>
+          Expérience Professionnelle
+        </h2>
+
+        <div class="space-y-6">
+          <div class="relative pl-8 border-l-2 border-[#4A7B9D]/30 hover:border-[#0A2F6C] dark:border-slate-600 dark:hover:border-blue-500 transition-colors">
+            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#0A2F6C] dark:bg-blue-500"></div>
+            <h3 class="text-xl font-semibold text-[#2C3E50] dark:text-white">Agent d'Exploitation et de Logistique</h3>
+            <p class="font-medium text-[#4A7B9D] dark:text-blue-400">Sté IMS FRUITS SARL</p>
+            <div class="flex flex-wrap items-center gap-4 text-sm mb-3 text-gray-500 dark:text-slate-400">
+              <span>📍 Laâyoune, Maroc</span>
+              <span>🗓️ Mars 2025 - Déc. 2025</span>
+            </div>
+            <ul class="space-y-2 text-[#2C3E50] dark:text-slate-300">
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Gestion logistique pour l'exportation de fruits et légumes</li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Planification des opérations d'exportation vers le Mali, la Mauritanie</li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Coordination avec transporteurs et douanes</li>
+            </ul>
+          </div>
+
+          <div class="relative pl-8 border-l-2 border-[#4A7B9D]/30 hover:border-[#0A2F6C] dark:border-slate-600 dark:hover:border-blue-500 transition-colors">
+            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#0A2F6C] dark:bg-blue-500"></div>
+            <h3 class="text-xl font-semibold text-[#2C3E50] dark:text-white">Gérant de Société</h3>
+            <p class="font-medium text-[#4A7B9D] dark:text-blue-400">Sté SAHARA PUB DESIGN</p>
+            <div class="flex flex-wrap items-center gap-4 text-sm mb-3 text-gray-500 dark:text-slate-400">
+              <span>📍 Guelmim, Maroc</span>
+              <span>🗓️ Déc. 2021 - Oct. 2024</span>
+            </div>
+            <ul class="space-y-2 text-[#2C3E50] dark:text-slate-300">
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Gestion opérationnelle et supervision d'équipe</li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Élaboration et gestion des budgets</li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#4A7B9D] dark:bg-blue-500 mt-2 flex-shrink-0"></span>Stratégie marketing et développement commercial</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommendations Section -->
+      <section class="mt-12">
+        <h2 class="text-3xl font-bold mb-8 text-center flex items-center justify-center gap-3 text-[#0A2F6C] dark:text-white">
+          <span class="w-12 h-12 rounded-xl bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] flex items-center justify-center">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+            </svg>
+          </span>
+          Témoignages
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white backdrop-blur-sm rounded-2xl p-6 border border-gray-200 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-500 dark:bg-slate-800 dark:border-slate-700">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] flex items-center justify-center text-white font-bold text-lg">B</div>
+              <div>
+                <h3 class="text-lg font-semibold dark:text-white">M. Abdelfatah BOUCHWAT</h3>
+                <p class="text-sm text-[#4A7B9D] dark:text-blue-400">Gérant de Sté WILL FISHING</p>
+              </div>
+            </div>
+            <p class="text-[#2C3E50] dark:text-slate-300 leading-relaxed">M. Aziz DAMANI a fait preuve d'un professionnalisme remarquable durant son poste d'Agent d'Exploitation. Sa capacité à organiser les opérations et à gérer les plannings a contribué significativement à l'efficacité de nos services.</p>
+            <div class="mt-4 pt-4 border-t border-[#E9ECEF] dark:border-slate-700 flex items-center gap-2">
+              <div class="flex -space-x-2">
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              </div>
+              <span class="text-sm text-gray-500 dark:text-slate-400">Recommandé</span>
+            </div>
+          </div>
+
+          <div class="bg-white backdrop-blur-sm rounded-2xl p-6 border border-gray-200 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-500 dark:bg-slate-800 dark:border-slate-700">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] flex items-center justify-center text-white font-bold text-lg">M</div>
+              <div>
+                <h3 class="text-lg font-semibold dark:text-white">M. JOUMANI MBAREK</h3>
+                <p class="text-sm text-[#4A7B9D] dark:text-blue-400">Gérant de Noune JAWHARA Sarl</p>
+              </div>
+            </div>
+            <p class="text-[#2C3E50] dark:text-slate-300 leading-relaxed">Aziz DAMANI a géré les fonctions administratives, commerciales et comptables avec une grande rigueur. Son sens de l'organisation et sa capacité d'analyse ont été des atouts majeurs pour notre société.</p>
+            <div class="mt-4 pt-4 border-t border-[#E9ECEF] dark:border-slate-700 flex items-center gap-2">
+              <div class="flex -space-x-2">
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              </div>
+              <span class="text-sm text-gray-500 dark:text-slate-400">Recommandé</span>
+            </div>
+          </div>
+
+          <div class="bg-white backdrop-blur-sm rounded-2xl p-6 border border-gray-200 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-500 dark:bg-slate-800 dark:border-slate-700">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-[#0A2F6C] to-[#4A7B9D] flex items-center justify-center text-white font-bold text-lg">K</div>
+              <div>
+                <h3 class="text-lg font-semibold dark:text-white">M. HASSAN KHYAR</h3>
+                <p class="text-sm text-[#4A7B9D] dark:text-blue-400">Gérant de IMS FRUITS</p>
+              </div>
+            </div>
+            <p class="text-[#2C3E50] dark:text-slate-300 leading-relaxed">Aziz a démontré une grande capacité d'adaptation et une excellente coordination logistique pour l'exportation. Son expertise en gestion des opérations et sa maîtrise des processus douaniers sont exemplaires.</p>
+            <div class="mt-4 pt-4 border-t border-[#E9ECEF] dark:border-slate-700 flex items-center gap-2">
+              <div class="flex -space-x-2">
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <svg class="w-4 h-4 text-[#0A2F6C] dark:text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              </div>
+              <span class="text-sm text-gray-500 dark:text-slate-400">Recommandé</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 mt-12 bg-[#0A2F6C] dark:bg-slate-800">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-white">
+          <div class="text-center md:text-left">
+            <p class="font-bold text-lg">DAMANI AZIZ</p>
+            <p class="text-sm opacity-80">Portfolio CV - 2025</p>
+          </div>
+          <div class="flex flex-col md:flex-row gap-4 md:gap-8 text-center">
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+              <span class="text-sm">dmn.aziz@gmail.com</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <span class="text-sm">+212 633 676 824</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const sunIcon = document.getElementById('sunIcon');
+    const moonIcon = document.getElementById('moonIcon');
+
+    // Check for saved theme preference or default to dark
+    const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+    if (savedTheme === 'dark') {
+      document.documentElement.classList.add('dark');
+      document.body.classList.add('dark', 'bg-slate-900');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      document.body.classList.toggle('dark', 'bg-slate-900');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+      sunIcon.classList.toggle('hidden', isDark);
+      moonIcon.classList.toggle('hidden', !isDark);
+    });
+  </script>
+</body>
+</html>
